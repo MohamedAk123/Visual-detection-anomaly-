@@ -1,0 +1,10 @@
+[project]
+name = "visual-anomaly-detection"
+version = "0.1.0"
+description = "Industrial quality inspection: classical visual anomaly detection"
+requires-python = ">=3.11,<3.12"
+dynamic = ["dependencies"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
